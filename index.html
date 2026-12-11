@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Batter Together: student concept demo</title>
+<meta name="description" content="A student DECA concept demo. Not affiliated with or endorsed by Hilton or Hampton by Hilton. Nothing is ordered, saved or charged.">
+<meta name="robots" content="noindex">
+<style>
+:root{--navy:#22303C;--yellow:#F6C343;--paper:#F7F3EA;--ink:#1D2630;--muted:#5A5F75;--amber:#C7781A}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.banner{background:var(--navy);color:#fff;font:600 12px/1.4 ui-monospace,Menlo,monospace;padding:9px 16px;text-align:center}
+.banner b{color:var(--yellow)}
+main{max-width:460px;margin:0 auto;padding:22px 18px 40px}
+.kicker{font-weight:700;font-size:13px;letter-spacing:1.5px;color:var(--muted)}
+h1{font-size:40px;line-height:1.02;margin:6px 0 8px;font-weight:900;color:var(--navy)}
+.sub{font-size:17px;margin:0 0 18px;color:var(--ink)}
+.sign{background:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 6px 20px rgba(10,11,98,.08);margin-bottom:18px;border-left:6px solid var(--yellow)}
+.sign .t{font:700 12px/1 ui-monospace,Menlo,monospace;letter-spacing:1px;color:var(--muted)}
+.sign .a{font-size:26px;font-weight:900;color:var(--navy);margin-top:8px;line-height:1.1}.sign .b{font-size:26px;font-weight:900;color:var(--amber);line-height:1.1}
+.item{background:#fff;border-radius:18px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 14px rgba(10,11,98,.08);margin-top:12px}
+.item .n{font-size:19px;font-weight:700}.item .d{font-size:13px;color:var(--muted);margin-top:2px}
+.step{display:flex;align-items:center;gap:10px}.step button{width:40px;height:40px;border-radius:20px;border:0;background:var(--navy);color:#fff;font-size:24px;font-weight:800;cursor:pointer}
+.step button.minus{background:#E2E6F3;color:var(--navy)}.step .c{min-width:22px;text-align:center;font-size:20px;font-weight:800}
+.lbl{font-weight:800;font-size:15px;margin:22px 0 4px;color:var(--navy)}
+.times{display:flex;gap:8px;flex-wrap:wrap}.times button{flex:1;min-width:88px;padding:12px 0;border-radius:14px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-weight:800;font-size:16px;cursor:pointer}
+.times button.on{background:var(--yellow);border-color:var(--yellow)}
+.go{margin-top:24px;width:100%;background:var(--navy);color:#fff;border:0;border-radius:20px;padding:18px 0;font-size:21px;font-weight:800;cursor:pointer}
+.go:disabled{opacity:.45}
+.fine{font:13px/1.45 ui-monospace,Menlo,monospace;color:var(--muted);text-align:center;margin-top:14px}
+.done{display:none;background:var(--navy);color:#fff;border-radius:24px;padding:34px 22px;text-align:center}
+.done .ck{width:96px;height:96px;border-radius:48px;background:var(--yellow);display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.done h2{font-size:34px;margin:0 0 8px}.done p{font-size:17px;opacity:.88;margin:0 0 6px}
+.board{margin-top:26px;background:#111820;border:3px solid var(--yellow);border-radius:18px;padding:16px;color:var(--yellow);font-family:ui-monospace,Menlo,monospace}
+.board .h{text-align:center;font-weight:800;letter-spacing:3px;font-size:16px}.board .tm{text-align:center;font-size:11px;color:#fff;opacity:.7;margin:4px 0 10px}
+.row{display:flex;align-items:center;justify-content:space-between;margin:8px 0;font-size:13px;letter-spacing:1px;color:#cfd6df}
+.dots{display:flex;gap:4px}.dots i{width:10px;height:10px;border-radius:5px;background:#2a3542;display:block}.dots i.f{background:var(--yellow)}
+.how{margin-top:26px}.how li{margin:6px 0;font-size:15px}
+footer{font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--muted);text-align:center;padding:10px 18px 30px;max-width:460px;margin:0 auto}
+</style></head><body>
+<div class="banner"><b>STUDENT CONCEPT DEMO</b> · DECA project by Spain Park High School students · Not affiliated with or endorsed by Hilton</div>
+<main>
+<div id="form">
+ <div class="kicker">BATTER TOGETHER</div>
+ <h1>Game-day bags</h1>
+ <p class="sub">Pre-order tonight. Ready at the front desk before you leave.</p>
+ <div class="sign"><div class="t">WAFFLE STATION</div><div class="a">Pour a little.</div><div class="b">Come back for more.</div></div>
+ <div class="item"><div><div class="n">Mini waffles</div><div class="d">Small batch, made to the list</div></div><div class="step"><button class="minus" data-k="w" data-d="-1" aria-label="fewer mini waffle bags">−</button><span class="c" id="c-w">0</span><button data-k="w" data-d="1" aria-label="more mini waffle bags">+</button></div></div>
+ <div class="item"><div><div class="n">Fresh fruit</div><div class="d">Cup</div></div><div class="step"><button class="minus" data-k="f" data-d="-1" aria-label="fewer fruit cups">−</button><span class="c" id="c-f">0</span><button data-k="f" data-d="1" aria-label="more fruit cups">+</button></div></div>
+ <div class="item"><div><div class="n">Milk or juice</div><div class="d">Carton</div></div><div class="step"><button class="minus" data-k="m" data-d="-1" aria-label="fewer drinks">−</button><span class="c" id="c-m">0</span><button data-k="m" data-d="1" aria-label="more drinks">+</button></div></div>
+ <div class="lbl">Pick up at</div>
+ <div class="times"><button data-t="6:00 AM">6:00</button><button data-t="6:30 AM" class="on">6:30</button><button data-t="7:00 AM">7:00</button></div>
+ <button class="go" id="go" disabled>Pre-order bags</button>
+ <div class="fine">Demo only. Nothing is ordered, saved, or charged.<br>No names, rooms, or payment details are asked for.</div>
+</div>
+<div class="done" id="done">
+ <div class="ck"><svg viewBox="0 0 32 32" width="58" height="58"><path d="M7 17l6 6L26 9" fill="none" stroke="#22303C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <h2>You’re all set</h2><p>Your bags will be ready in the morning.</p><p id="sum"></p>
+ <p style="font-size:14px;opacity:.7;margin-top:14px">Demo only. Nothing was ordered or saved.</p>
+</div>
+<div class="board" aria-label="Morning Scoreboard demo">
+ <div class="h">MORNING SCOREBOARD</div><div class="tm">TEAM: YOUR TEAM · demo screen, not live data</div>
+ <div class="row"><span>MINIS POURED</span><span class="dots" id="d1"></span></div>
+ <div class="row"><span>FOOD SAVED</span><span class="dots" id="d2"></span></div>
+ <div class="row"><span>MEALS SHARED</span><span class="dots" id="d3"></span></div>
+</div>
+<ol class="how"><li><b>Plan ahead:</b> scan the key-card QR at check-in and pre-order game-day bags.</li><li><b>Pour a little:</b> minis and small plates sit in front; full sizes are always there.</li><li><b>See the score:</b> the breakfast-area scoreboard shows minis poured, food saved, meals shared.</li></ol>
+</main>
+<footer>Batter Together is a student concept for the DECA EHL Hospitality Sustainability Innovation Challenge, 2026. Hampton by Hilton and Hilton are trademarks of their owners; this page is not an official Hilton or Hampton site.</footer>
+<script>
+const c={w:0,f:0,m:0};let t='6:30 AM';const go=document.getElementById('go');
+function upd(){for(const k in c)document.getElementById('c-'+k).textContent=c[k];go.disabled=!(c.w+c.f+c.m);}
+document.querySelectorAll('.step button').forEach(b=>b.onclick=()=>{const k=b.dataset.k;c[k]=Math.max(0,Math.min(9,c[k]+ +b.dataset.d));upd();});
+document.querySelectorAll('.times button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.times button').forEach(x=>x.classList.remove('on'));b.classList.add('on');t=b.dataset.t;});
+go.onclick=()=>{document.getElementById('form').style.display='none';const d=document.getElementById('done');d.style.display='block';
+ const parts=[];if(c.w)parts.push(c.w+' mini waffle bag'+(c.w>1?'s':''));if(c.f)parts.push(c.f+' fruit');if(c.m)parts.push(c.m+' drink'+(c.m>1?'s':''));
+ document.getElementById('sum').textContent=parts.join(', ')+' · pick up '+t;fill(Math.min(14,4+c.w));window.scrollTo({top:0,behavior:'smooth'});};
+function dots(id,n){const e=document.getElementById(id);e.innerHTML='';for(let i=0;i<14;i++){const x=document.createElement('i');if(i<n)x.className='f';e.appendChild(x);}}
+function fill(a){dots('d1',a);dots('d2',Math.max(0,a-3));dots('d3',Math.max(0,a-7));}
+fill(0);upd();
+</script></body></html>
